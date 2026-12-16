@@ -1,2 +1,3 @@
 # tsg4
-Windows setup bundle
+
+Redistributable Windows setup bundle published as release assets.
